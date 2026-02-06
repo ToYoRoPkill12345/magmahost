@@ -1,0 +1,2 @@
+# magmahost
+Hosting Minecraft Server
